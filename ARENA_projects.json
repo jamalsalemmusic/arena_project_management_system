@@ -1,0 +1,90 @@
+[
+    {
+        "project_name": "Solar Future",
+        "category": "Energy from waste",
+        "state": "New South Wales",
+        "city": "Sydney",
+        "funding": 300000.0,
+        "total_cost": 500000.0,
+        "start_date": "12/11/2008",
+        "end_date": "12/12/2022",
+        "type": "RenewableEnergy"
+    },
+    {
+        "project_name": "Wind Vision",
+        "category": "Wind energy",
+        "state": "Victoria",
+        "city": "Melbourne",
+        "funding": 500000.0,
+        "total_cost": 750000.0,
+        "start_date": "01/11/2000",
+        "end_date": "02/12/2009",
+        "type": "RenewableEnergy"
+    },
+    {
+        "project_name": "Hydro NextGen",
+        "category": "Education",
+        "state": "Queensland",
+        "city": "Brisbane",
+        "funding": 400000.0,
+        "total_cost": 600000.0,
+        "start_date": "06/08/2000",
+        "end_date": "04/12/2025",
+        "type": "Education"
+    },
+    {
+        "project_name": "BioPower Drive",
+        "category": "Bioenergy",
+        "state": "South Australia",
+        "city": "Adelaide",
+        "funding": 250000.0,
+        "total_cost": 450000.0,
+        "start_date": "12/12/2004",
+        "end_date": "11/11/2022",
+        "type": "RenewableEnergy"
+    },
+    {
+        "project_name": "Geothermal Edge",
+        "category": "Distributed energy resources",
+        "state": "Western Australia",
+        "city": "Perth",
+        "funding": 600000.0,
+        "total_cost": 850000.0,
+        "start_date": "05/07/2020",
+        "end_date": "01/05/2024",
+        "type": "RenewableEnergy"
+    },
+    {
+        "project_name": "Tidal Techwave",
+        "category": "Battery storage",
+        "state": "Tasmania",
+        "city": "Hobart",
+        "funding": 350000.0,
+        "total_cost": 550000.0,
+        "start_date": "10/10/2010",
+        "end_date": "12/12/2012",
+        "type": "RenewableEnergy"
+    },
+    {
+        "project_name": "Green Grid",
+        "category": "Electric vehicles",
+        "state": "Australian Capital Territory",
+        "city": "Canberra",
+        "funding": 300000.0,
+        "total_cost": 700000.0,
+        "start_date": "11/11/2000",
+        "end_date": "12/12/2022",
+        "type": "RenewableEnergy"
+    },
+    {
+        "project_name": "Global Energy",
+        "category": "Renewable Energy",
+        "state": "New South Wales",
+        "city": "Wollongong",
+        "funding": 5000000.0,
+        "total_cost": 10000000.0,
+        "start_date": "20/09/2010",
+        "end_date": "20/09/2025",
+        "type": "RenewableEnergy"
+    }
+]

@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<diagram program="umlet" version="14.3.0">
+  <zoom_level>6</zoom_level>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>342</x>
+      <y>300</y>
+      <w>156</w>
+      <h>312</h>
+    </coordinates>
+    <panel_attributes>/Project/
+--
+-project_name: string
+-category: string
+-state: string
+-city: string
+-funding: float
+-total_cost: float
+-start_date: date
+-end_date: date
+--
++__init__()
++get_project_name(): string
++get_category(): string
++get_year_started(): string
++get_state(): string
++get_city(): string
++get_funding(): float
++get_total_cost(): float
++get_start_date(): date
++get_end_date(): date
++set_project_name(string): void
++set_category(string): void
++set_year_started(string): void
++set_state(string): void
++set_city(string): string
++set_funding(float): void
++set_total_cost(float): void
++set_start_date(date): void
++set_end_date(date): void
+/+display_details(): void/
++to_dict(): dictionary
++from_dict(data: dict): Project {static}</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>330</x>
+      <y>0</y>
+      <w>192</w>
+      <h>216</h>
+    </coordinates>
+    <panel_attributes>{Singleton}
+ProjectManagementSystem
+--
+-projects: list[Project]
+-file_name: string
+-modified: boolean
+-_instance: ProjectManagementSystem {static}
+--
++__new__()
++__init__()
++display_menu(): void
+-_write_projects_to_file(): void
++import_file(): void
+-_process_project_data(list[string]): void
++create_project(): void
++view_projects(): void
++modify_project(): void
++search_project(): void
++generate_report(): void
++generate_chart(): void
++save_to_json(filename): void
++load_from_json(filename): void
++exit_system(): void</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>408</x>
+      <y>210</y>
+      <w>66</w>
+      <h>102</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;&lt;&lt;-
+ manages v
+m1= 1
+m2= *</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;150.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>432</x>
+      <y>660</y>
+      <w>102</w>
+      <h>42</h>
+    </coordinates>
+    <panel_attributes>Education
+--
++__init__()
++display_details(): string</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>288</x>
+      <y>660</y>
+      <w>102</w>
+      <h>42</h>
+    </coordinates>
+    <panel_attributes>RenewableEnergy
+--
++__init__()
++display_details(): string</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>330</x>
+      <y>606</y>
+      <w>72</w>
+      <h>66</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;-</panel_attributes>
+    <additional_attributes>100.0;10.0;10.0;90.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>426</x>
+      <y>606</y>
+      <w>66</w>
+      <h>66</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;-</panel_attributes>
+    <additional_attributes>10.0;10.0;90.0;90.0</additional_attributes>
+  </element>
+</diagram>
